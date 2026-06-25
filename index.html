@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mariana Carbajal | UX/UI Designer & Software Engineer</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700&family=Syncopate:wght@700&display=swap" rel="stylesheet">
+</head>
+<body class="dark-theme">
+
+    <div class="glow-container">
+        <div class="blob blob-pink"></div>
+        <div class="blob blob-blue"></div>
+    </div>
+
+    <header>
+        <div class="logo">MARIANA<span>.</span></div>
+        <nav class="nav-links">
+            <a href="#work" class="active">Work</a>
+            <a href="#about">About</a>
+            <a href="#contact" class="nav-cta">Let's Talk</a>
+        </nav>
+    </header>
+
+    <section class="hero-section">
+        <div class="hero-tag">UX/UI DESIGN // FULL-STACK DEVELOPMENT</div>
+        <h1>BUILDING DIGITAL <span>EXPERIENCES</span> WITH CODE & DESIGN.</h1>
+        <p class="hero-subtext">I bridge the gap between elegant interface design and robust programmatic execution. Engineering high-fidelity digital products with a bold, modern edge.</p>
+        <div class="hero-actions">
+            <a href="#work" class="btn btn-primary">View Case Studies</a>
+            <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+        </div>
+    </section>
+
+    <section id="work" class="portfolio-section">
+        <div class="section-header">
+            <h2>SELECTED WORK</h2>
+            <div class="filter-bar">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="engineering">Engineering</button>
+                <button class="filter-btn" data-filter="uiux">UX/UI Design</button>
+            </div>
+        </div>
+
+        <div class="project-grid" id="projectGrid">
+            <div class="project-card" data-category="engineering">
+                <div class="card-visual-frame tech-stack-preview">
+                    <code>const app = express();<br>app.use('/api/v1', router);</code>
+                </div>
+                <div class="card-meta">
+                    <span class="category-tag">Full-Stack Dev</span>
+                    <h3>Nexus Core Engine</h3>
+                    <p>A distributed microservice data indexing middleware API designed for ultra-low latency transaction caching processing.</p>
+                    <button class="explore-link" onclick="openCaseStudy('nexus')">Read Case Study &rarr;</button>
+                </div>
+            </div>
+
+            <div class="project-card" data-category="uiux">
+                <div class="card-visual-frame dynamic-ui-preview">
+                    <div class="mock-ui-element"></div>
+                </div>
+                <div class="card-meta">
+                    <span class="category-tag">UX/UI Design</span>
+                    <h3>Aura Smart Wallet</h3>
+                    <p>End-to-end design layout framework focusing on frictionless digital asset management and interactive financial dashboard flows.</p>
+                    <button class="explore-link" onclick="openCaseStudy('aura')">Read Case Study &rarr;</button>
+                </div>
+            </div>
+
+            <div class="project-card" data-category="engineering">
+                <div class="card-visual-frame canvas-preview">
+                    <div class="interactive-node"></div>
+                </div>
+                <div class="card-meta">
+                    <span class="category-tag">Creative Engineering</span>
+                    <h3>Veloce Neural Render</h3>
+                    <p>An interactive WebGL algorithmic engine capable of translating volumetric layout graphs into dynamic node patterns.</p>
+                    <button class="explore-link" onclick="openCaseStudy('veloce')">Read Case Study &rarr;</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="footer-wrap">
+            <h2>HAVE AN IDEA?</h2>
+            <p>Let's architect something beautiful together.</p>
+            <a href="mailto:mariana@example.com" class="giant-mail">hello@mariana.dev</a>
+        </div>
+        <p class="copy">&copy; 2026 Mariana Carbajal. Crafted with passion.</p>
+    </footer>
+
+    <div id="caseStudyDrawer" class="drawer">
+        <div class="drawer-content">
+            <span class="close-drawer" onclick="closeCaseStudy()">&times;</span>
+            <div id="drawerBody"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
